@@ -12,7 +12,7 @@ const page = () => {
             Contact Us
           </h1>
           <p className="text-xl md:text-2xl leading-relaxed font-light text-white/90">
-            Have questions, need a demo, or want to integrate CareSync in your
+            Have questions, need a demo, or want to integrate LongCare in your
             hospital? Drop us a message — we respond fast.
           </p>
         </div>

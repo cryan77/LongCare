@@ -19,7 +19,7 @@ const page = () => {
           </h1>
 
           <p className="text-xl md:text-2xl leading-relaxed max-w-4xl mx-auto font-light text-white/90">
-            CareSync delivers end-to-end hospital automation powered by AI —
+            LongCare delivers end-to-end hospital automation powered by AI —
             designed to reduce chaos, improve care, and scale operations
             intelligently.
           </p>

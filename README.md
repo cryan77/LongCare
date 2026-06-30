@@ -1,7 +1,7 @@
-  <h1>🏥 CareSync</h1>
+  <h1>🏥 LongCare</h1>
 
   <p>
-    <strong>CareSync</strong> is a full-stack hospital management system built with
+    <strong>LongCare</strong> is a full-stack hospital management system built with
     <strong>Next.js</strong> on the frontend and <strong>FastAPI</strong> on the backend.
     The project integrates <strong>LangGraph</strong> to enable intelligent,
     AI-driven workflows and automation for modern healthcare operations.
@@ -45,8 +45,8 @@
 
   <h3>1️⃣ Clone the Repository</h3>
   <pre>
-git clone git@github.com:jenasuraj/CareSync.git
-cd CareSync
+git clone https://github.com/cryan77/LongCare.git
+cd LongCare
   </pre>
 
   <h3>2️⃣ Frontend Setup (Next.js)</h3>

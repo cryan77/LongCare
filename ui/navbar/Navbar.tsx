@@ -62,11 +62,11 @@ const Navbar = () => {
         <h1 className="ml-5 text-2xl flex items-center justify-center gap-2 ">
           {!isDashboard ? (
             <Link href="/" className="flex gap-2 text-white items-center">
-              <IoLogoFirefox color="white" size={35}/><p>CareSync</p>
+              <IoLogoFirefox color="white" size={35}/><p>LongCare</p>
             </Link>
           ):(
             <div className="flex gap-2  text-white items-center">
-              <IoLogoFirefox color="white" size={35}/><p>CareSync</p>
+              <IoLogoFirefox color="white" size={35}/><p>LongCare</p>
             </div>
           )}
         </h1>

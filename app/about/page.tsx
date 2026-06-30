@@ -13,7 +13,7 @@ const page = () => {
         {/* Hero */}
         <div className="max-w-5xl mx-auto text-center mb-20">
           <h1 className="text-5xl md:text-6xl mb-6 tracking-tight">
-            CareSync, The AI-Powered Hospital Management System
+            LongCare, The AI-Powered Hospital Management System
           </h1>
 
           <p className="text-xl md:text-2xl leading-relaxed max-w-4xl mx-auto font-light text-white/90">

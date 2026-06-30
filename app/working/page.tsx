@@ -7,11 +7,11 @@ const page = () => {
         {/* Hero */}
         <div className="max-w-5xl mx-auto text-center mb-20">
           <h1 className="text-5xl md:text-6xl  mb-6 tracking-tight">
-            How CareSync Works
+            How LongCare Works
           </h1>
 
           <p className="text-xl md:text-2xl leading-relaxed max-w-4xl mx-auto font-light text-white/90">
-            CareSync connects patients, doctors, and hospital administrators
+            LongCare connects patients, doctors, and hospital administrators
             through an AI-powered workflow — reducing manual effort and
             improving care delivery.
           </p>

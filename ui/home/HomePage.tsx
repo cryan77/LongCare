@@ -6,7 +6,7 @@ import ButtonToLogin from "./ButtonToLogin";
 
 
 export const metadata: Metadata = {
-  title: "CareSync.io | Home",
+  title: "LongCare.io | Home",
   description: "Manage patients, doctors, appointments, and your healthcare system seamlessly.",
   keywords: ["hospital", "health", "management", "patients", "appointments"],
 };
@@ -29,7 +29,7 @@ return (
           </h1>
 
           <p className="text-md sm:text-base md:text-lg text-gray-300 max-w-3xl">
-            Welcome to CareSync — a modern platform
+            Welcome to LongCare — a modern platform
             designed to simplify healthcare operations. Manage patients, doctors,
             appointments, and payments seamlessly in one secure dashboard.
             Empowering hospitals with efficiency, accuracy, and better patient care
